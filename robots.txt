@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /evidence/field-note.txt
+# Demo clue: the path is /evidence/field-note.txt

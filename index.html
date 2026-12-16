@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IEEE Cyber Quest — Break the Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">⌘</span> IEEE <b>CYBER QUEST</b></div>
+    <span class="demo">EXECom DEMO · 3 LAYERS</span>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">A PROGRESSIVE WEB INVESTIGATION</p>
+      <h1>Break the <span>Web.</span></h1>
+      <p class="sub">Every clue opens another layer. Investigate carefully, submit the flag, and reach the core.</p>
+      <div class="teamline">
+        <label for="team">TEAM NAME</label>
+        <input id="team" maxlength="24" placeholder="e.g. Team Alpha">
+        <button id="saveTeam" class="secondary">Set team</button>
+        <span id="teamStatus" class="muted">Demo mode — progress is saved in this browser.</span>
+      </div>
+    </section>
+
+    <section class="progress-wrap">
+      <div class="progress-head"><b>MISSION PROGRESS</b><span id="progressText">0 / 3 layers cleared</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="layer-tabs" id="layerTabs">
+        <span class="active">01 · SURFACE</span><span>02 · HIDDEN PATH</span><span>03 · THE CORE</span>
+      </div>
+    </section>
+
+    <section class="panel" id="challengePanel">
+      <div class="panel-top"><span class="status-dot"></span><span id="layerLabel">LAYER 01 / 03</span><span class="points">100 PTS</span></div>
+      <h2 id="challengeTitle">The Surface</h2>
+      <p id="challengeDesc">A message has been left where ordinary visitors rarely look. Inspect this page's source code and find the flag hidden in an HTML comment.</p>
+      <div class="cluebox">
+        <div class="cluehead"><span>▣</span> INVESTIGATION BRIEF</div>
+        <p id="challengeBrief">Open the page source (Ctrl + U), search for the word “evidence”, and inspect the nearby comment.</p>
+      </div>
+      <div class="submitrow">
+        <label for="flagInput">SUBMIT YOUR FLAG</label>
+        <div class="entry"><input id="flagInput" autocomplete="off" spellcheck="false" placeholder="IEEE{...}"><button id="submitFlag">Submit flag ↗</button></div>
+        <p id="feedback" aria-live="polite"></p>
+      </div>
+      <div class="panel-foot"><span>RULE: one correct flag unlocks the next layer.</span><button id="reset" class="textbtn">Reset demo</button></div>
+    </section>
+
+    <section class="evidence">
+      <h3>AVAILABLE EVIDENCE</h3>
+      <div class="evidence-grid">
+        <a href="evidence/field-note.txt" target="_blank" rel="noopener"><span>TXT</span><b>Field note</b><small>Initial investigation note</small></a>
+        <a href="robots.txt" target="_blank" rel="noopener"><span>WEB</span><b>Site rules</b><small>Public crawler instructions</small></a>
+        <a href="evidence/access-record.json" target="_blank" rel="noopener"><span>JSON</span><b>Access record</b><small>Simulated permissions data</small></a>
+      </div>
+    </section>
+    <footer>IEEE student event concept · Fictional challenge environment · No real systems are targeted</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
+<!-- EVIDENCE: The first flag is IEEE{SOURCE_SCOUT}. This is intentionally visible for the demonstration challenge. -->
