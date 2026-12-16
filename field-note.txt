@@ -1,0 +1,9 @@
+FIELD NOTE 02
+The hidden route was found. The next transmission is encoded.
+
+Base64 transmission:
+SUVFRXtDT1JFX0RFVEVDVElWRX0=
+
+Decode this Base64 string to reveal the final flag.
+
+For Layer 2, the flag is: IEEE{FOLLOW_THE_PATH}

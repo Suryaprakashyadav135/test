@@ -1,0 +1,7 @@
+{
+  "environment": "FICTIONAL TRAINING SIMULATION",
+  "role": "visitor",
+  "can_view_admin_panel": false,
+  "can_read_public_evidence": true,
+  "note": "This is sample evidence only; it does not represent a real access-control system."
+}
